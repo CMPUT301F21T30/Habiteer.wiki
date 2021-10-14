@@ -6,3 +6,5 @@ The following object classes are used within the Habiteer app:
 * User
 * Sharing
 * Locations
+
+## CRC Cards
