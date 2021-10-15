@@ -1,11 +1,11 @@
 The following object classes are used within the Habiteer app:
-* MainActivity
-* ProfileFragment
 * Habit
 * Habit Event
 * User
-* Sharing
 * Locations
+Android classes (for now):
+* MainActivity
+* ProfileFragment
 
 ## CRC Cards
 As of 2021-10-14, See [Google Doc](https://docs.google.com/document/d/1ZQ1Z3-517NrsejuAzd5bU76pHmzSbDPGnX8KA1wcHIw/edit) for attribution:
