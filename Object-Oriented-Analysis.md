@@ -8,7 +8,8 @@ The following object classes are used within the Habiteer app:
 * Locations
 
 ## CRC Cards
-As of 2021-10-14:
+As of 2021-10-14, See [Google Doc](https://docs.google.com/document/d/1ZQ1Z3-517NrsejuAzd5bU76pHmzSbDPGnX8KA1wcHIw/edit) for attribution:
+
 <table>
   <tr>
    <td colspan="2" >Class: Habit
@@ -33,9 +34,9 @@ As of 2021-10-14:
 
 <li>ProfileFragment
 
-<li>User
+<li>Use
 
-<li>Habit Event?
+<li>Habit Event
 </li>
 </ul>
    </td>
@@ -70,10 +71,13 @@ As of 2021-10-14:
 </ul>
    </td>
    <td>Collaborators:
-<p>
-Habit
-<p>
-Location
+<ul>
+
+<li>Habit
+
+<li>Location
+</li>
+</ul>
    </td>
   </tr>
 </table>
@@ -106,12 +110,15 @@ Location
 </ul>
    </td>
    <td>Collaborators:
-<p>
-Habits
-<p>
-HabitEvent
-<p>
-ProfileFragment
+<ul>
+
+<li>Habits
+
+<li>HabitEvent
+
+<li>ProfileFragment
+</li>
+</ul>
    </td>
   </tr>
 </table>
@@ -132,10 +139,13 @@ ProfileFragment
 </ul>
    </td>
    <td>Collaborators:
-<p>
-Habits
-<p>
-User
+<ul>
+
+<li>Habits
+
+<li>User
+</li>
+</ul>
    </td>
   </tr>
 </table>
@@ -153,8 +163,11 @@ User
 Record where the habit took place
    </td>
    <td>Collaborators:
-<p>
-Habit events
+<ul>
+
+<li>Habit events
+</li>
+</ul>
    </td>
   </tr>
 </table>
@@ -177,12 +190,19 @@ Habit events
 </ul>
    </td>
    <td>Collaborators:
-<p>
-Habits
-<p>
-Habit Event
-<p>
-Users
+<ul>
+
+<li>Habits
+
+<li>Habit Event
+
+<li>Users
+
+<li>Locations
+
+<li>ProfileFragement
+</li>
+</ul>
    </td>
   </tr>
 </table>
