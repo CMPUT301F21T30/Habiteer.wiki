@@ -34,7 +34,7 @@ As of 2021-10-14, See [Google Doc](https://docs.google.com/document/d/1ZQ1Z3-517
 
 <li>ProfileFragment
 
-<li>Use
+<li>User
 
 <li>Habit Event
 </li>
@@ -196,7 +196,7 @@ Record where the habit took place
 
 <li>Habit Event
 
-<li>Users
+<li>User
 
 <li>Locations
 
