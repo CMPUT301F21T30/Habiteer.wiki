@@ -110,16 +110,16 @@ As a doer, I want to manually reorder habits on my list of habits.
 <b>As a doer, I want to grant or deny another doer permission to follow all my public habits.</b>
 * This will be done in project part 4
 
-> <b>US 05.03.01 [updated]</b>
+><b>US 05.03.01 [updated]</b>
 <b>As a doer, I want to view the public habits and visual indicators of the other doers I am granted to follow.</b>
 * This will be done in project part 4
 
 ## Geolocation and Maps
-> <b>US 06.01.01 [updated]</b>
+><b>US 06.01.01 [updated]</b>
 <b>As a doer, I want a habit event to have an optional location to record where it happened.</b>
 * This will be done in project part 4
 
-> <b>US 06.01.02 [new]</b>
+><b>US 06.01.02 [new]</b>
 <b>As a doer, I want the location for a habit event to be specified using a map within the app, with the current phone position as the default location.</b>
 * This will be done in project part 4
 
