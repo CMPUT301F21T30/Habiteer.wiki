@@ -101,26 +101,26 @@ As a doer, I want to delete a habit event of mine.
 
 ## Habit Following and Sharing
 
-> US 05.01.01:
+><b>US 05.01.01:</b>
 
 As a doer, I want to ask another doer to follow all their public habits.
 * This will be done in project part 4
 
-> US 05.02.01:
+><b>US 05.02.01:</b>
 
 As a doer, I want to grant or deny another doer permission to follow all my public habits.
 * This will be done in project part 4
 
-> US 05.03.01 [updated]
+> <b>US 05.03.01 [updated]</b>
 As a doer, I want to view the public habits and visual indicators of the other doers I am granted to follow.
 * This will be done in project part 4
 
 ## Geolocation and Maps
-> US 06.01.01 [updated]
+> <b>US 06.01.01 [updated]</b>
 As a doer, I want a habit event to have an optional location to record where it happened.
 * This will be done in project part 4
 
-> US 06.01.02 [new]****
+> <b>US 06.01.02 [new]</b>
 As a doer, I want the location for a habit event to be specified using a map within the app, with the current phone position as the default location.
 * This will be done in project part 4
 
