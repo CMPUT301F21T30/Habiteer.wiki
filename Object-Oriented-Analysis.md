@@ -3,12 +3,13 @@ The following object classes are used within the Habiteer app:
 * Habit Event
 * User
 * Locations
-Android classes (for now):
-* MainActivity
-* ProfileFragment
 
 ## CRC Cards
-As of 2021-10-14, See [Google Doc](https://docs.google.com/document/d/1ZQ1Z3-517NrsejuAzd5bU76pHmzSbDPGnX8KA1wcHIw/edit) for attribution:
+As of 2021-11-05, See [Google Doc](https://docs.google.com/document/d/1ZQ1Z3-517NrsejuAzd5bU76pHmzSbDPGnX8KA1wcHIw/edit) for attribution:
+
+
+CRC Cards
+
 
 <table>
   <tr>
@@ -47,7 +48,7 @@ As of 2021-10-14, See [Google Doc](https://docs.google.com/document/d/1ZQ1Z3-517
 
 <table>
   <tr>
-   <td colspan="2" >Class: Habit Event
+   <td colspan="2" >Class: HabitEvent
    </td>
   </tr>
   <tr>
@@ -112,11 +113,13 @@ As of 2021-10-14, See [Google Doc](https://docs.google.com/document/d/1ZQ1Z3-517
    <td>Collaborators:
 <ul>
 
-<li>Habits
+<li>Habit
 
 <li>HabitEvent
 
 <li>ProfileFragment
+
+<li>Session
 </li>
 </ul>
    </td>
@@ -141,7 +144,7 @@ As of 2021-10-14, See [Google Doc](https://docs.google.com/document/d/1ZQ1Z3-517
    <td>Collaborators:
 <ul>
 
-<li>Habits
+<li>Habit
 
 <li>User
 </li>
@@ -154,18 +157,21 @@ As of 2021-10-14, See [Google Doc](https://docs.google.com/document/d/1ZQ1Z3-517
 
 <table>
   <tr>
-   <td colspan="2" >Class: Locations
+   <td colspan="2" >Class: Location
    </td>
   </tr>
   <tr>
    <td>Responsibilities:
-<p>
-Record where the habit took place
+<ul>
+
+<li>Record where the habit took place
+</li>
+</ul>
    </td>
    <td>Collaborators:
 <ul>
 
-<li>Habit events
+<li>HabitEvent
 </li>
 </ul>
    </td>
@@ -192,15 +198,290 @@ Record where the habit took place
    <td>Collaborators:
 <ul>
 
-<li>Habits
+<li>Habit
 
-<li>Habit Event
+<li>HabitEvent
 
 <li>User
 
-<li>Locations
+<li>Location
 
 <li>ProfileFragement
+
+<li>Session
+</li>
+</ul>
+   </td>
+  </tr>
+</table>
+
+
+
+<table>
+  <tr>
+   <td colspan="2" >Class: LoginActivity
+   </td>
+  </tr>
+  <tr>
+   <td>Responsibilities:
+<ul>
+
+<li>Handles user login 
+
+<li>Displays login screen
+</li>
+</ul>
+   </td>
+   <td>Collaborators:
+<ul>
+
+<li>SignupActivity
+
+<li>User
+</li>
+</ul>
+   </td>
+  </tr>
+</table>
+
+
+
+<table>
+  <tr>
+   <td colspan="2" >Class: SignupActivity
+   </td>
+  </tr>
+  <tr>
+   <td>Responsibilities:
+<ul>
+
+<li>Handles signup of the user
+
+<li>Displays login screen
+</li>
+</ul>
+   </td>
+   <td>Collaborators:
+<ul>
+
+<li>User
+
+<li>LoginActivity
+</li>
+</ul>
+   </td>
+  </tr>
+</table>
+
+
+
+<table>
+  <tr>
+   <td colspan="2" >Class: ViewHabitActivity
+   </td>
+  </tr>
+  <tr>
+   <td>Responsibilities:
+<ul>
+
+<li>Handles View habit
+
+<li>Users can view their habit details
+</li>
+</ul>
+   </td>
+   <td>Collaborators:
+<ul>
+
+<li>Habit
+
+<li>User
+
+<li>Session
+</li>
+</ul>
+   </td>
+  </tr>
+</table>
+
+
+
+<table>
+  <tr>
+   <td colspan="2" >Class: ListHabitViewModel
+   </td>
+  </tr>
+  <tr>
+   <td>Responsibilities:
+<ul>
+
+<li>Handles viewing the list of habits
+</li>
+</ul>
+   </td>
+   <td>Collaborators:
+<ul>
+
+<li>Habit
+
+<li>User
+
+<li>ListHabitFragment
+
+<li>Session
+</li>
+</ul>
+   </td>
+  </tr>
+</table>
+
+
+
+<table>
+  <tr>
+   <td colspan="2" >Class: AddEditHabitActivity
+   </td>
+  </tr>
+  <tr>
+   <td>Responsibilities:
+<ul>
+
+<li>Gives the user an option to add a habit
+</li>
+</ul>
+   </td>
+   <td>Collaborators:
+<ul>
+
+<li>Habit
+
+<li>User
+
+<li>Session
+</li>
+</ul>
+   </td>
+  </tr>
+</table>
+
+
+
+<table>
+  <tr>
+   <td colspan="2" >Class: AddEditHabitModel
+   </td>
+  </tr>
+  <tr>
+   <td>Responsibilities:
+<ul>
+
+<li>Allows the user to choose a start and end date when adding a habit
+</li>
+</ul>
+   </td>
+   <td>Collaborators:
+<ul>
+
+<li>Habit
+
+<li>User
+
+<li>Session
+</li>
+</ul>
+   </td>
+  </tr>
+</table>
+
+
+
+<table>
+  <tr>
+   <td colspan="2" >Class: AddHabitEventActivity
+   </td>
+  </tr>
+  <tr>
+   <td>Responsibilities:
+<ul>
+
+<li>Directs user to the add habit event activity where they can add an event
+</li>
+</ul>
+   </td>
+   <td>Collaborators:
+<ul>
+
+<li>Habit
+
+<li>HabitEvent
+
+<li>User
+
+<li>Session
+</li>
+</ul>
+   </td>
+  </tr>
+</table>
+
+
+
+<table>
+  <tr>
+   <td colspan="2" >Class: AddHabitEventModel
+   </td>
+  </tr>
+  <tr>
+   <td>Responsibilities:
+<ul>
+
+<li>Setting the title for the activity
+
+<li>Sets the framework of the design
+</li>
+</ul>
+   </td>
+   <td>Collaborators:
+<ul>
+
+<li>Habit
+
+<li>HabitEvent
+
+<li>User
+
+<li>Session
+</li>
+</ul>
+   </td>
+  </tr>
+</table>
+
+
+
+<table>
+  <tr>
+   <td colspan="2" >Class: Session
+   </td>
+  </tr>
+  <tr>
+   <td>Responsibilities:
+<ul>
+
+<li>Creates a new sedition every time a user logs in.
+
+<li>Retrieves the users data from the firebase
+</li>
+</ul>
+   </td>
+   <td>Collaborators:
+<ul>
+
+<li>Habit
+
+<li>HabitEvent
+
+<li>User
 </li>
 </ul>
    </td>
