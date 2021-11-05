@@ -470,7 +470,7 @@ CRC Cards
 
 <li>Creates a new sedition every time a user logs in.
 
-<li>Retrieves the users data from the firebase
+<li>Retrieves the users data from Firebase
 </li>
 </ul>
    </td>
