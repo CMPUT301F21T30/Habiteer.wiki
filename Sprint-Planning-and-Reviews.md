@@ -1,5 +1,4 @@
 ###  User Stories
-## Tasks completed are in bold
 
 
 ## Habits
