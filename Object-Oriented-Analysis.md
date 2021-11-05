@@ -3,7 +3,8 @@ The following object classes are used within the Habiteer app:
 * Habit Event
 * User
 * Locations
-
+## UML Diagram
+Located at https://lucid.app/documents/embeddedchart/58baf286-df94-4f35-9b44-9397d34745d6?invitationId=inv_cec64906-08f9-46ac-968f-c1ba4a64c583#
 ## CRC Cards
 As of 2021-11-05, See [Google Doc](https://docs.google.com/document/d/1ZQ1Z3-517NrsejuAzd5bU76pHmzSbDPGnX8KA1wcHIw/edit) for attribution:
 
