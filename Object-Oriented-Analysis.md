@@ -489,3 +489,57 @@ CRC Cards
   </tr>
 </table>
 
+<table>
+  <tr>
+   <td colspan="2" >Class: FollowingList
+   </td>
+  </tr>
+  <tr>
+   <td>Responsibilities:
+<ul>
+
+<li>Shows the list of followers of a particular user
+
+</li>
+</ul>
+   </td>
+   <td>Collaborators:
+<ul>
+
+<li>Habit
+
+<li>User
+
+<li>Session
+</li>
+</ul>
+   </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+   <td colspan="2" >Class: View_others_habits
+   </td>
+  </tr>
+  <tr>
+   <td>Responsibilities:
+<ul>
+
+<li>Shows the public habit of a user and their progress indicator
+
+</li>
+</ul>
+   </td>
+   <td>Collaborators:
+<ul>
+
+<li>Habit
+
+<li>User
+</li>
+</ul>
+   </td>
+  </tr>
+</table>
+
