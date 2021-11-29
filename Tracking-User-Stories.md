@@ -27,7 +27,7 @@
 
 <b>As a doer, I want to delete a habit of mine, and any corresponding habit events.</b>
 * Deleting a habit has been implemented and perfectly working
-* Deleting habit events will be done in project part 4.
+* Deleting habit events implemented. 
 
 ><b> US 01.06.01: </b>
 
@@ -37,7 +37,7 @@
 ><b> US 01.07.01: </b>
 
 <b>As a doer, I want to see what habits I need to do today. </b>
-* This will be done in project part 4
+* This has been implemented
 
 ><b> US 01.08.01:</b>
 
