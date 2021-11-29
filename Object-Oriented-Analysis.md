@@ -6,7 +6,8 @@ The following object classes are used within the Habiteer app:
 ## UML Diagram
 Located at https://lucid.app/documents/embeddedchart/58baf286-df94-4f35-9b44-9397d34745d6?invitationId=inv_cec64906-08f9-46ac-968f-c1ba4a64c583#
 ## CRC Cards
-As of 2021-11-05, See [Google Doc](https://docs.google.com/document/d/1ZQ1Z3-517NrsejuAzd5bU76pHmzSbDPGnX8KA1wcHIw/edit) for attribution:
+As of 2021-11-29, See [Google Doc](https://docs.google.com/document/d/1ZQ1Z3-517NrsejuAzd5bU76pHmzSbDPGnX8KA1wcHIw/edit) for attribution:
+
 
 
 CRC Cards
@@ -489,6 +490,8 @@ CRC Cards
   </tr>
 </table>
 
+
+
 <table>
   <tr>
    <td colspan="2" >Class: FollowingList
@@ -499,7 +502,6 @@ CRC Cards
 <ul>
 
 <li>Shows the list of followers of a particular user
-
 </li>
 </ul>
    </td>
@@ -517,6 +519,8 @@ CRC Cards
   </tr>
 </table>
 
+
+
 <table>
   <tr>
    <td colspan="2" >Class: View_others_habits
@@ -527,7 +531,6 @@ CRC Cards
 <ul>
 
 <li>Shows the public habit of a user and their progress indicator
-
 </li>
 </ul>
    </td>
@@ -537,6 +540,66 @@ CRC Cards
 <li>Habit
 
 <li>User
+</li>
+</ul>
+   </td>
+  </tr>
+</table>
+
+
+
+<table>
+  <tr>
+   <td colspan="2" >Class: SearchUserFragment
+   </td>
+  </tr>
+  <tr>
+   <td>Responsibilities:
+<ul>
+
+<li>Shows the search page and displays  the result of the search 
+</li>
+</ul>
+   </td>
+   <td>Collaborators:
+<ul>
+
+<li>User
+
+<li>Session
+</li>
+</ul>
+   </td>
+  </tr>
+</table>
+
+
+
+<table>
+  <tr>
+   <td colspan="2" >Class: FollowUserActivity
+   </td>
+  </tr>
+  <tr>
+   <td>Responsibilities:
+<ul>
+
+<li>Shows the profile of the searched user
+
+<li>Allows the user to send a request to the searched user
+</li>
+</ul>
+   </td>
+   <td>Collaborators:
+<ul>
+
+<li>Habit
+
+<li>User
+
+<li>Session
+
+<li>FollowingList
 </li>
 </ul>
    </td>
