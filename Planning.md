@@ -35,3 +35,7 @@ During the calls we would discuss what we need to do and who will do what part.
 ## 24 NOV
 * Discussed what was left to complete the project so that we could merge it.
 * Discussed issues we were facing and tried to solve it.
+
+## 26 NOV
+* Presented the TA with our search method to get the users from Firestore Database.
+* Discussed with the TA on how to improve upon our search method
