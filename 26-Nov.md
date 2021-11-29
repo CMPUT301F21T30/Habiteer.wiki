@@ -1,1 +1,0 @@
-* Discussed with TA on how to implement search to get the users from Firestore Database.
