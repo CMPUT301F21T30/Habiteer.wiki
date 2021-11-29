@@ -24,3 +24,14 @@ During the calls we would discuss what we need to do and who will do what part.
 * Solved the error we had in our sessions class.
 * Discussed changes to the mockups that had to be made in order to match the project requirements
 
+## 10 NOV
+* We discussed what was left for the project and ranked it according to priority.
+* We assigned what tasks we will be doing for the final part of the project.
+
+## 17 NOV
+* Discussed with the TA on how about we are going to complete the project.
+* Changed our firebase so that users, habits, and events were all collections on their own and would interact with each other using an ID.
+
+## 24 NOV
+* Discussed what was left to complete the project so that we could merge it.
+* Discussed issues we were facing and tried to solve it.
