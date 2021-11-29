@@ -47,7 +47,7 @@
 > US 01.08.02: 
 
 As a doer, I want to manually reorder habits on my list of habits.
-* This will be done in project part 4
+* This is working
 
 ><b> US 01.09.01:</b>
 
@@ -69,27 +69,26 @@ As a doer, I want to manually reorder habits on my list of habits.
 > <b>US 02.03.01:</b>
 
 <b>As a doer, I want a habit event to have an optional photograph to record what happened.</b>
-* This will be done in project part 4
-
+* This is implemented and working
 > <b>US 02.03.02:</b>
 
 <b>As a doer, I want the photograph for a habit event to be taken with the camera within the app.</b>
-* This will be done in project part 4
+*  This is implemented and working
 
 > <b>US 02.04.01:</b>
 
 <b>As a doer, I want to view a given habit event and all its available details.</b>
-* This will be done in project part 4
+*  This is implemented and working
 
 > <b>US 02.05.01:</b>
 
 <b>As a doer, I want to edit the details of a habit event of mine.</b>
-* This will be done in project part 4
+*  This is implemented and working
 
 > <b>US 02.06.01:</b>
 
 <b>As a doer, I want to delete a habit event of mine.</b>
-* This will be done in project part 4
+*  This is implemented and working
 
 ## Profile
 
@@ -103,23 +102,23 @@ As a doer, I want to manually reorder habits on my list of habits.
 ><b>US 05.01.01:</b>
 
 <b>As a doer, I want to ask another doer to follow all their public habits.</b>
-* This will be done in project part 4
+*  This is implemented and working
 
 ><b>US 05.02.01:</b>
 
 <b>As a doer, I want to grant or deny another doer permission to follow all my public habits.</b>
-* This will be done in project part 4
+* This is implemented
 
 ><b>US 05.03.01 [updated]</b>
 <b>As a doer, I want to view the public habits and visual indicators of the other doers I am granted to follow.</b>
-* This will be done in project part 4
+*  This is implemented
 
 ## Geolocation and Maps
 ><b>US 06.01.01 [updated]</b>
 <b>As a doer, I want a habit event to have an optional location to record where it happened.</b>
-* This will be done in project part 4
+* This is working
 
 ><b>US 06.01.02 [new]</b>
 <b>As a doer, I want the location for a habit event to be specified using a map within the app, with the current phone position as the default location.</b>
-* This will be done in project part 4
+*  This is implemented and working well.
 
