@@ -111,7 +111,7 @@ As a doer, I want to manually reorder habits on my list of habits.
 
 ><b>US 05.03.01 [updated]</b>
 <b>As a doer, I want to view the public habits and visual indicators of the other doers I am granted to follow.</b>
-*  This is implemented
+*  This is not implemented yet.
 
 ## Geolocation and Maps
 ><b>US 06.01.01 [updated]</b>
