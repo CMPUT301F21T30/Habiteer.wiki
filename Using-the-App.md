@@ -3,3 +3,6 @@ Sometimes the login button is unresponsive due to Firebase timing out. If the ap
 
 # Edit habit
 On this screen, the user can edit the name, end date, days per week and reason for their habit. The start date cannot be changed.
+
+# Search
+Search other users to follow here. Queries are case-sensitive.
