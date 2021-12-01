@@ -6,3 +6,6 @@ On this screen, the user can edit the name, end date, days per week and reason f
 
 # Search
 Search other users to follow here. Queries are case-sensitive.
+
+# Add/Edit habit event
+The habit event start date cannot be changed, to prevent users from cheating if they forget to do a habit the day after.
